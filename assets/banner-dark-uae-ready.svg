@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111B2E"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+      <animate attributeName="x1" values="-100%;100%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.82" cy="0.32" r="0.45">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18">
+        <animate attributeName="stop-opacity" values="0.18;0.26;0.18" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.18" cy="0.85" r="0.4">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E2D4A" stroke-width="0.7" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" stroke="#243554" stroke-width="1.5"/>
+
+  <rect x="56" y="0.75" width="188" height="3.5" rx="1.75" fill="url(#accentLine)"/>
+
+  <!-- Live breathing status dot + eyebrow -->
+  <circle cx="62" cy="54" r="4" fill="#34D399" opacity="0.5">
+    <animate attributeName="r" values="4;10;4" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0;0.55" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="62" cy="54" r="4" fill="#34D399"/>
+  <text x="76" y="58" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.9" font-weight="600">ABU DHABI &amp; DUBAI · NO VISA SPONSORSHIP NEEDED · 3+ YRS PRODUCTION HEALTHTECH</text>
+
+  <text x="56" y="132" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6">Aman Malik</text>
+  <text x="56" y="176" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.2">Full-Stack Systems &amp; Mobile Engineer</text>
+  <text x="56" y="209" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Multi-Tenant HealthTech SaaS · React Native · Real-Time &amp; Applied AI</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="56" y="242" width="66" height="32" rx="8" fill="#132038" stroke="#263B5E"/>
+    <text x="89" y="262.5" text-anchor="middle" fill="#F1F5F9">React</text>
+    <rect x="130" y="242" width="96" height="32" rx="8" fill="#132038" stroke="#263B5E"/>
+    <text x="178" y="262.5" text-anchor="middle" fill="#F1F5F9">TypeScript</text>
+    <rect x="234" y="242" width="110" height="32" rx="8" fill="#132038" stroke="#263B5E"/>
+    <text x="289" y="262.5" text-anchor="middle" fill="#F1F5F9">React Native</text>
+    <rect x="352" y="242" width="76" height="32" rx="8" fill="#132038" stroke="#263B5E"/>
+    <text x="390" y="262.5" text-anchor="middle" fill="#F1F5F9">Node.js</text>
+    <rect x="436" y="242" width="84" height="32" rx="8" fill="#132038" stroke="#263B5E"/>
+    <text x="478" y="262.5" text-anchor="middle" fill="#F1F5F9">MongoDB</text>
+    <rect x="528" y="242" width="64" height="32" rx="8" fill="#132038" stroke="#263B5E"/>
+    <text x="560" y="262.5" text-anchor="middle" fill="#F1F5F9">Redis</text>
+    <rect x="600" y="242" width="96" height="32" rx="8" fill="#132038" stroke="#263B5E"/>
+    <text x="648" y="262.5" text-anchor="middle" fill="#F1F5F9">Cloudflare</text>
+  </g>
+
+  <g opacity="0.98">
+    <text x="775" y="58" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" font-weight="600">ARCHITECTURE // LIVE FLOW</text>
+
+    <!-- Animated connector lines -->
+    <path id="p1" d="M 885 110 L 945 110" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+    <path id="p2" d="M 1035 138 L 1035 170" stroke="#334E7A" stroke-width="1.8"/>
+    <path id="p3" d="M 960 198 L 910 198" stroke="#334E7A" stroke-width="1.8"/>
+    <path id="p4" d="M 842 226 L 842 258 L 960 258" stroke="#818CF8" stroke-width="1.6" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <path id="p5" d="M 1042 226 L 1042 242" stroke="#334E7A" stroke-width="1.8"/>
+
+    <!-- Port dots -->
+    <circle cx="885" cy="110" r="3" fill="#38BDF8"/>
+    <circle cx="945" cy="110" r="3" fill="#38BDF8"/>
+    <circle cx="1035" cy="138" r="3" fill="#334E7A"/>
+    <circle cx="1035" cy="170" r="3" fill="#818CF8"/>
+    <circle cx="960" cy="198" r="3" fill="#334E7A"/>
+    <circle cx="910" cy="198" r="3" fill="#38BDF8"/>
+
+    <!-- Nodes -->
+    <rect x="775" y="82" width="110" height="56" rx="10" fill="#0F1A2E" stroke="#2B436B" stroke-width="1.4"/>
+    <text x="830" y="106" text-anchor="middle" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Web &amp; Mobile</text>
+    <text x="830" y="124" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">React / RN</text>
+
+    <rect x="945" y="82" width="180" height="56" rx="10" fill="#0F1A2E" stroke="#38BDF8" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1035" y="106" text-anchor="middle" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Typed Edge &amp; API</text>
+    <text x="1035" y="124" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Zod + RBAC + Sync</text>
+
+    <rect x="775" y="170" width="135" height="56" rx="10" fill="#0F1A2E" stroke="#2B436B" stroke-width="1.4"/>
+    <text x="842.5" y="194" text-anchor="middle" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Jobs &amp; Webhooks</text>
+    <text x="842.5" y="212" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Idempotent / BullMQ</text>
+
+    <rect x="960" y="170" width="165" height="56" rx="10" fill="#0F1A2E" stroke="#818CF8" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1042.5" y="194" text-anchor="middle" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Tenant Data</text>
+    <text x="1042.5" y="212" text-anchor="middle" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Mongo / Redis / DO</text>
+
+    <rect x="960" y="242" width="165" height="32" rx="8" fill="#132038" stroke="#263B5E"/>
+    <circle cx="984" cy="258" r="3.5" fill="#34D399" opacity="0.5">
+      <animate attributeName="r" values="3.5;8;3.5" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="984" cy="258" r="3.5" fill="#34D399"/>
+    <text x="1049" y="262" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">26 clinics synced</text>
+
+    <!-- Traveling live data packets -->
+    <circle r="3.6" fill="#38BDF8">
+      <animateMotion dur="1.8s" repeatCount="indefinite" path="M 885 110 L 945 110"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#818CF8">
+      <animateMotion dur="1.8s" begin="0.7s" repeatCount="indefinite" path="M 1035 138 L 1035 170"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="1.8s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.0" fill="#38BDF8">
+      <animateMotion dur="2.0s" begin="1.1s" repeatCount="indefinite" path="M 960 198 L 910 198"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="2.0s" begin="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2" fill="#34D399">
+      <animateMotion dur="2.8s" begin="0.4s" repeatCount="indefinite" path="M 842 226 L 842 258 L 960 258"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
