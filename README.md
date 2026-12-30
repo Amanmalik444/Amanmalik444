@@ -4,9 +4,9 @@
   and switch the commented Mode B badge + summary line below to live.
 -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=3">
-  <img alt="Aman Malik - Full-Stack Systems &amp; Mobile Engineer" src="./assets/banner-dark.svg?v=3" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=4">
+  <img alt="Aman Malik - Full-Stack Systems &amp; Mobile Engineer" src="./assets/banner-dark.svg?v=4" width="100%">
 </picture>
 
 <p align="center">
