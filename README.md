@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Aman Malik - Frontend &amp; Full-Stack Engineer" src="./assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2">
+  <img alt="Aman Malik - Frontend &amp; Full-Stack Engineer" src="./assets/banner-dark.svg?v=2" width="100%">
 </picture>
 
 <p align="center">
@@ -19,9 +19,9 @@ I build **multi-tenant clinical web platforms, React Native apps, and reliable N
 
 <a href="https://github.com/Amanmalik444/hunch">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hunch-card-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hunch-card-light.svg">
-    <img alt="Hunch - Multiplayer party game hub on Cloudflare Durable Objects" src="./assets/hunch-card-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hunch-card-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hunch-card-light.svg?v=2">
+    <img alt="Hunch - Multiplayer party game hub on Cloudflare Durable Objects" src="./assets/hunch-card-dark.svg?v=2" width="100%">
   </picture>
 </a>
 
